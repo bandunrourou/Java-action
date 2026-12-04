@@ -45,7 +45,7 @@ npx serve .
 
 ## 在线访问
 
-本项目已启用 GitHub Pages，可通过仓库的 Pages 链接在线访问（见仓库 Settings → Pages）。
+在线试玩：https://bandunrourou.github.io/Java-action/
 
 ## 版本
 
