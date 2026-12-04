@@ -6,7 +6,7 @@
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const today=()=>new Date().toISOString().slice(0,10);
   const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-  const books=window.JAVA_BOOKS, allQ=window.JAVA_QUESTIONS.concat(window.JAVA_EXTRA_QUESTIONS||[],window.JAVA_REAL_QUESTIONS||[],window.JAVA_REAL2_QUESTIONS||[],window.JAVA_PPT_QUESTIONS||[]);
+  const books=window.JAVA_BOOKS, allQ=(window.JAVA_QUESTIONS||[]).concat(window.JAVA_PTA_QUESTIONS||[]);
 
   function fresh(){
     return {xp:0,coins:0,dailyDone:0,date:today(),streak:0,lastActive:'',answers:{},favorites:[],
