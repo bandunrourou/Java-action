@@ -208,17 +208,17 @@ JScrollPane jsp = new ___ (jta);`, options: ['JScrollPane', 'JPanel', 'JScrollBa
 
   // ===== 在线补充：菜鸟教程 Java 实例（按章节归类）=====
   // 第1-2章 语言基础
-  { id: 'b09', book: 'basic', type: 'output', source: '在线·菜鸟教程 字符串比较', prompt: '下面两行分别输出什么？', code: `String s1 = "runoob";
+  { id: 'a16', book: 'api', type: 'output', source: '在线·菜鸟教程 字符串比较', prompt: '下面两行分别输出什么？', code: `String s1 = "runoob";
 String s2 = new String("runoob");
 System.out.println(s1 == s2);
 System.out.println(s1.equals(s2));`, options: ['false 然后 true', 'true 然后 true', 'false 然后 false', '编译错误'], answer: 0, explain: '== 比较对象地址，new 出来的 s2 与字面量 s1 地址不同；equals 比较内容，都为 runoob 所以相等。' },
-  { id: 'b10', book: 'basic', type: 'fill', source: '在线·菜鸟教程 数字求和', prompt: '补全累加运算符，输出是多少？', code: `int[] num = {1, 2, 3, 4, 5};
+  { id: 'f13', book: 'flow', type: 'fill', source: '在线·菜鸟教程 数字求和', prompt: '补全累加运算符，输出是多少？', code: `int[] num = {1, 2, 3, 4, 5};
 int sum = 0;
 for (int n : num) {
   sum ___ n;
 }
 System.out.println(sum);`, options: ['+=', '=', '-=', '*='], answer: 0, explain: 'sum += n 逐步累加，1+2+3+4+5 = 15。' },
-  { id: 'b11', book: 'basic', type: 'output', source: '在线·菜鸟教程 数组长度', prompt: '数组 length 输出多少？', code: `int[] a = new int[10];
+  { id: 'a17', book: 'api', type: 'output', source: '在线·菜鸟教程 数组长度', prompt: '数组 length 输出多少？', code: `int[] a = new int[10];
 System.out.println(a.length);`, options: ['10', '9', '11', '编译错误'], answer: 0, explain: '数组 length 属性返回元素个数，new int[10] 长度为 10。' },
 
   // 第3章 流程控制
