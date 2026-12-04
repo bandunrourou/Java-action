@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java-action · Java 编程行动</title>
+<link rel="icon" href="assets/index.icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><span class="emblem"><i>J</i></span><span class="logo-text">Java<span>-action</span></span><span class="brand-sub">JAVA 编程行动</span></div>
+    <nav class="nav" id="nav">
+      <button data-page="base">行动基地</button>
+      <button data-page="study" class="active">学习中心</button>
+      <button data-page="library">题库仓库</button>
+      <button data-page="operator">特战干员</button>
+      <button data-page="gear">战备配置</button>
+      <button data-page="notes">版本说明</button>
+    </nav>
+    <div class="top-actions">
+      <button class="ghost" id="musicBtn">🎵 音乐：开</button>
+      <button class="ghost" id="voiceBtn">🔊 语音库</button>
+      <button class="ghost" id="soundBtn">声音设置 ▾</button>
+      <button class="ghost" id="fxBtn">动效：标准</button>
+    </div>
+  </header>
+
+  <div class="statusbar">
+    <div class="level"><b>学习等级 Lv.<span id="level">01</span></b><span class="xp" id="xpText">0 / 100 XP</span><div class="xpbar"><i id="xpFill"></i></div></div>
+    <div class="coin">哈弗币 <b id="coins">0</b></div>
+    <div class="status-actions">
+      <button class="ghost" data-page="wallet">成长与钱包</button>
+      <button class="ghost" data-page="rank">排行榜</button>
+      <button class="ghost" data-page="review">复习排期</button>
+    </div>
+  </div>
+
+  <main class="layout">
+    <section class="panel main-panel" id="page"></section>
+    <aside class="panel side-panel" id="side"></aside>
+  </main>
+
+  <footer class="director">
+    <div class="portrait"><img src="assets/operator-07.jpg" alt="Java 总监"></div>
+    <div class="tip"><b>Java 总监</b><span id="directorTip">先把基础打牢，再进战场写真正的代码。</span></div>
+    <div class="foot-stats"><span>今日行动</span><b id="footDone">0 题</b></div>
+    <div class="foot-keys">ESC 暂停 / 返回　F11 全屏</div>
+  </footer>
+</div>
+<audio id="bgm" src="assets/bgm.wav" loop preload="auto"></audio>
+<script src="questions.js"></script>
+<script src="bank-extra.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

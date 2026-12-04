@@ -1,0 +1,23 @@
+# 系统/编辑器生成文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# 依赖与构建产物（如后续引入）
+node_modules/
+dist/
+build/
+
+# 环境变量与密钥
+.env
+.env.*
+*.key
+*.pem
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
